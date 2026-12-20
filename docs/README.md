@@ -8,5 +8,4 @@ KeySender is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.github
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/KeySender)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
