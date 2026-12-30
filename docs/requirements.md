@@ -30,7 +30,7 @@ The requirements of these requirements.
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R3.1 | The code is at <https://github.com/richelbilderbeek/KeySender> | Done | [1](https://github.com/richelbilderbeek/KeySender) |
+| R3.1 | The code is in [a public repository](https://github.com/richelbilderbeek/KeySender) | Done | [1](https://github.com/richelbilderbeek/KeySender) |
 | R3.2 | Written in C++ | Done | [1](https://github.com/richelbilderbeek/KeySender/blob/master/ProjectKeySender.cpp) |
 | R3.3 | KeySender is free software, with the GPL 3.0 license | Done | [1](https://github.com/richelbilderbeek/KeySender/blob/master/LICENSE) |
 
