@@ -2,7 +2,7 @@
 site_name = "KeySender"
 site_url = "https://richelbilderbeek.github.io/KeySender/"
 repo_url = "https://github.com/richelbilderbeek/KeySender"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
